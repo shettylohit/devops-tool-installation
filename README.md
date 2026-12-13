@@ -86,6 +86,64 @@ Argo CD CLI, GitLab CI/CD guidance, SonarQube, Nexus Repository, AWS ECR guidanc
 
 Go, Pulumi, OpenTofu, Cilium CLI, Linkerd CLI, Falco, Kyverno CLI, OPA, Kafka, RabbitMQ, Datadog, Dynatrace guidance, Crossplane guidance, Karpenter guidance, Kubecost guidance.
 
+# Tool Coverage
+
+## Level 1 — Essential
+
+| Category | Tools / Technologies |
+|---|---|
+| Linux & Scripting | Linux checks, Bash, Python |
+| Version Control | Git |
+| CI/CD | Jenkins, GitHub Actions guidance |
+| Containers | Docker, Docker Compose |
+| Container Orchestration | Kubernetes guidance, kubectl |
+| Kubernetes Package Management | Helm |
+| Infrastructure as Code (IaC) | Terraform |
+| Configuration Management | Ansible |
+| Cloud Platform | AWS guidance, AWS CLI |
+| Kubernetes on AWS | eksctl |
+| Web Server / Reverse Proxy | Nginx |
+| Monitoring & Metrics | Prometheus, Grafana |
+| Security & Vulnerability Scanning | Trivy |
+
+## Level 2 — Should Know
+
+| Category | Tools / Technologies |
+|---|---|
+| GitOps | Argo CD CLI |
+| CI/CD | GitLab CI/CD guidance |
+| Code Quality | SonarQube |
+| Artifact Management | Nexus Repository |
+| Container Registry | AWS ECR guidance |
+| Infrastructure as Code (IaC) | CloudFormation guidance |
+| Observability | OpenTelemetry Collector |
+| Logging & Monitoring | ELK, Loki |
+| Secrets Management | Vault guidance |
+| API Testing | Postman guidance |
+| Kubernetes Package Management | Helm advanced |
+| Service Mesh | Istio CLI |
+| Infrastructure Security | Checkov |
+| Backup & Disaster Recovery | Velero CLI |
+
+## Level 3 — Advanced / Specialization
+
+| Category | Tools / Technologies |
+|---|---|
+| Programming Language | Go |
+| Infrastructure as Code (IaC) | Pulumi, OpenTofu |
+| Kubernetes Networking | Cilium CLI |
+| Service Mesh | Linkerd CLI |
+| Runtime Security | Falco |
+| Kubernetes Policy Management | Kyverno CLI, OPA |
+| Messaging & Streaming | Kafka, RabbitMQ |
+| Observability Platforms | Datadog, Dynatrace guidance |
+| Kubernetes Infrastructure Management | Crossplane guidance |
+| Kubernetes Autoscaling | Karpenter guidance |
+| Cloud Cost Management | Kubecost guidance |
+
+You can copy this directly into your .md or README.md file.
+
+
 ## Installation behavior
 
 - Each tool has an individual wrapper script under its level directory.
