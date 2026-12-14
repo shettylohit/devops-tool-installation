@@ -1,0 +1,50 @@
+01 Linux: scripts/01-linux.sh
+02 Bash: scripts/02-bash.sh
+03 Python: scripts/03-python.sh
+04 Git: scripts/04-git.sh
+05 Jenkins: scripts/05-jenkins.sh
+06 GitHub Actions: scripts/06-github-actions.sh
+07 Docker: scripts/07-docker.sh
+08 Docker Compose: scripts/08-docker-compose.sh
+09 Kubernetes: scripts/09-kubernetes.sh
+10 kubectl: scripts/10-kubectl.sh
+11 Helm: scripts/11-helm.sh
+12 Terraform: scripts/12-terraform.sh
+13 Ansible: scripts/13-ansible.sh
+14 AWS: scripts/14-aws.sh
+15 AWS CLI: scripts/15-aws-cli.sh
+16 eksctl: scripts/16-eksctl.sh
+17 Nginx: scripts/17-nginx.sh
+18 Prometheus: scripts/18-prometheus.sh
+19 Grafana: scripts/19-grafana.sh
+20 Trivy: scripts/20-trivy.sh
+21 Argo CD: scripts/21-argo-cd.sh
+22 GitLab CI/CD: scripts/22-gitlab-ci-cd.sh
+23 SonarQube: scripts/23-sonarqube.sh
+24 Nexus/JFrog: scripts/24-nexus-jfrog.sh
+25 AWS ECR: scripts/25-aws-ecr.sh
+26 CloudFormation: scripts/26-cloudformation.sh
+27 OpenTelemetry: scripts/27-opentelemetry.sh
+28 ELK Stack: scripts/28-elk-stack.sh
+29 Loki: scripts/29-loki.sh
+30 Vault: scripts/30-vault.sh
+31 Postman: scripts/31-postman.sh
+32 Advanced Helm: scripts/32-advanced-helm.sh
+33 Istio: scripts/33-istio.sh
+34 Checkov: scripts/34-checkov.sh
+35 Velero: scripts/35-velero.sh
+36 Go: scripts/36-go.sh
+37 Pulumi: scripts/37-pulumi.sh
+38 OpenTofu: scripts/38-opentofu.sh
+39 Cilium: scripts/39-cilium.sh
+40 Linkerd: scripts/40-linkerd.sh
+41 Falco: scripts/41-falco.sh
+42 Kyverno: scripts/42-kyverno.sh
+43 OPA: scripts/43-opa.sh
+44 Kafka: scripts/44-kafka.sh
+45 RabbitMQ: scripts/45-rabbitmq.sh
+46 Datadog: scripts/46-datadog.sh
+47 Dynatrace: scripts/47-dynatrace.sh
+48 Crossplane: scripts/48-crossplane.sh
+49 Karpenter: scripts/49-karpenter.sh
+50 Kubecost: scripts/50-kubecost.sh

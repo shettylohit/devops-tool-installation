@@ -1,0 +1,17 @@
+# Runtime logs
+logs/*
+!logs/.gitkeep
+
+# Local environment/secrets
+.env
+.env.*
+*.pem
+*.key
+credentials
+.aws/
+
+# Temporary downloads and build outputs
+*.tar.gz
+*.zip
+*.tmp
+.DS_Store

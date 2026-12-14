@@ -1,2 +1,0 @@
-# No Python dependencies required by the core installer.
-# Checkov is installed into an isolated virtual environment by its script.
