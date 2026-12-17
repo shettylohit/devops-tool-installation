@@ -1,0 +1,26 @@
+# Installation logs (the folder itself is kept via logs/.gitkeep)
+logs/*
+!logs/.gitkeep
+*.log
+.logs/
+
+# Secrets - never commit these
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+credentials
+secrets.*
+
+# Editor / OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
+
+# Build artefacts
+*.zip
+*.tar.gz
